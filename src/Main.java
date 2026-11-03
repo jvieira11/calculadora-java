@@ -22,6 +22,10 @@ public class Main{
         } else if (operacao == '*') {
             resultado = num1 * num2;
         } else if (operacao == '/') {
+            if (num2 == 0) {
+                System.out.println("Erro: divisão por zero não é permitida.");
+                return;
+            }
             resultado = num1 / num2;
         } else {
             System.out.println("Operação inválida");
